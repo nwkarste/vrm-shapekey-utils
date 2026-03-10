@@ -1,0 +1,9 @@
+[project]
+name = "shapekey-utils"
+version = "0.1.0"
+description = "Blender shapeky utility plugin"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fake-bpy-module>=20251003",
+]
